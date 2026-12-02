@@ -11,3 +11,6 @@ A lightweight Streamlit app for tracking expiring U.S. and Canadian government c
 ## Run Locally
     python3 -m pip install -r requirements.txt
     python3 -m streamlit run app.py
+
+## Or check it out live at:
+https://re-compete-bids.streamlit.app
